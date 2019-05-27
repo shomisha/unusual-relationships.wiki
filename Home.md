@@ -33,5 +33,6 @@ class Boss extends Model {
 }
 ```
 
-The example above shows how you can use the `belongsToManyThrough` relationship to connect your model to its distantly related models. 
-To learn more about this which methods work with which database structures, as well as how to use those methods, head over to our  [wiki pages](https://github.com/shomisha/unusual-relationships/wiki).
+The example above shows how you can use the `belongsToManyThrough` relationship to connect your model to its distantly related models.
+
+To learn more about this package, how to install and use it and which relationships you can access through its methods please go through the other pages in our wiki.
