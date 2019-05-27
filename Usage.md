@@ -62,7 +62,7 @@ The method definitions provided above contain only the mandatory arguments, howe
 This overriding can be done through optional parameters and depends on the relationship you are using. 
 You can read more about optional parameters on our wiki pages dedicated to the relationships. If you do not override any of the keys, Laravel's prescribed convention will be used to generate key names.
 
-The relationships we implement using this package are fully functional as any other Laravel methods. You may constrain them, eager or lazy load them, eager load them using dot-notation, use them in API resources as conditionals and perform any action on them that you would on a native relationship. If you are not familiar with Laravel's relationship and not sure what you can do with them please take a look at the [official documentation page for them](https://laravel.com/docs/5.8/eloquent-relationships).
+The relationships we implement using this package are fully functional as any other Laravel relationships. You may constrain them, eager or lazy load them, eager load them using dot-notation, use them in API resources as conditionals and perform any action on them that you would on a native relationship. If you are not familiar with Laravel's relationship and not sure what you can do with them please take a look at the [official documentation page for them](https://laravel.com/docs/5.8/eloquent-relationships).
 
 More information about the relationships and their respective methods can be found on our [BelongsToManyThrough](https://github.com/shomisha/unusual-relationships/wiki/BelongsToManyThrough)
 and [HasManyThroughBelongsTo](https://github.com/shomisha/unusual-relationships/wiki/HasManyThroughBelongsTo) wiki pages.
