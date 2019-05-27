@@ -65,13 +65,13 @@ class Team extends Model
 
 ***Note:** you are **not obliged to have the through relationship defined** in order to use the `belongsToManyThrough` method. In other words, the `tasks()` method can work perfectly fine on the `Team` model from the example even without the `members()` relationship method being defined.
 
-In the example, the first argument passed is the model we want the parent model to be related through, and the second argument is the model through which the related models can establish a connection.
+In the example, the first argument passed is the model we want the parent model to be related to, and the second argument is the model through which the related models can establish a connection.
 
 ### Overriding database identifiers
 
 The previous examples are created with the assumptions that the pivot table and all the foreign keys are created using the conventions Laravel works in. In such a situation it is enough that you provide the `belongsToManyThrough` with the related and through `Model` class names and everything else is configured out of the box.
 
-You can read more about Laravel's database conventions in the link to the relationships page above, however the identifiers generated for the above example used, provided none were overridden, would be:
+You can read more about Laravel's database conventions on [Laravel's relationships docs](https://laravel.com/docs/5.8/eloquent-relationships), however the identifiers generated for the above example used, provided none were overridden, would be:
  * The pivot table between the `Employee` and `Task` models: `employee_task`
  * Foreign key for the `Employee` model: `employee_id`
  * Foreign key for the `Task` model: `task_id`
