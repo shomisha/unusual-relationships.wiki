@@ -32,7 +32,7 @@ class Employee extends Model {
 
 class Office extends Model
 {
-    public function office()
+    public function tenants()
     {
         return $this->hasMany(Employee::class);    
     }
@@ -60,8 +60,7 @@ class Boss extends Model {
 
 The method definitions provided above contain only the mandatory arguments, however you are able to override the names of the keys used in your database.
 This overriding can be done through optional parameters and depends on the relationship you are using. 
-You can read more about optional parameters on our wiki pages dedicated to the relationships. If you do not override any of the keys, Laravel's 
-prescribed convention will be used to generate key names.
+You can read more about optional parameters on our wiki pages dedicated to the relationships. If you do not override any of the keys, Laravel's prescribed convention will be used to generate key names.
 
 More information about the relationships and their respective methods can be found on our [BelongsToManyThrough](https://github.com/shomisha/unusual-relationships/wiki/BelongsToManyThrough)
 and [HasManyThroughBelongsTo](https://github.com/shomisha/unusual-relationships/wiki/HasManyThroughBelongsTo) wiki pages.
