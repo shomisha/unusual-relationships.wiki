@@ -8,7 +8,7 @@ Then we introduce the `Task` entity. So a `Task` can be performed by multiple `E
 
 You can see a visual representation of the relationships in the ER diagram below:
 
-#insertimagehere
+![BelongsToManyThrough ER diagram](https://raw.githubusercontent.com/shomisha/unusual-relationships/master/img/BelongsToManyThrough.png)
 
 In a Laravel setup we would have three models to represent the described structure, and that would look like this:
 
