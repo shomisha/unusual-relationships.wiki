@@ -28,7 +28,7 @@ class Employee extends Model
 
 class Task extends Model
 {
-	public function employees()
+    public function employees()
     {
     	return $this->belongsToMany(Employee::class);
     }
@@ -51,7 +51,7 @@ In order to load the tasks directly from a `Team` instance we can utilize the `b
 ```php
 class Team extends Model
 {
-	public function members()
+    public function members()
     {
     	return $this->hasMany(Employee::class);
     }
